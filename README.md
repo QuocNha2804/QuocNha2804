@@ -82,6 +82,72 @@
 &nbsp;
 <br>
 
+<h2 align="center">🚀 Featured Projects 🚀</h2>
+<br>
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🌊 <a href="https://pretest-five-pearl.vercel.app" target="_blank">Pretest Ocean (duan-pretest)</a></h3>
+      <p>
+        Webapp ôn thi trắc nghiệm Pretest song ngữ Anh – Việt gồm 4 bộ đề (196 câu hỏi), hỗ trợ bật/tắt dịch tiếng Việt ngay trên từng câu, chấm đáp án tức thì kèm giải thích chi tiết và bảng điều hướng câu hỏi trực quan. Ứng dụng tự động lưu các câu hay sai cùng lịch sử điểm cao nhất vào localStorage để ôn luyện tập trung, với giao diện tông xanh nước biển và hiệu ứng tương tác mượt mà.
+      </p>
+      <p>
+        <b>Công nghệ:</b>
+        <code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>HTML5</code> <code>CSS3 (Custom Properties, Flexbox/Grid, SVG &amp; micro-interaction animations)</code> <code>Web Storage API (localStorage)</code> <code>ESLint</code>
+      </p>
+      <a href="https://pretest-five-pearl.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo - Pretest Ocean" height="26" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>🏛️ <a href="https://qnhax-chinhtri.vercel.app/" target="_blank">Ôn Tập Lý Luận Chính Trị</a></h3>
+      <p>
+        Ứng dụng web ôn tập và thi thử trắc nghiệm hai môn Lịch sử Đảng Cộng sản Việt Nam và Tư tưởng Hồ Chí Minh (1.950 câu hỏi kèm giải thích), hỗ trợ ôn theo chương/mục, tự động lưu câu hay sai, tìm kiếm tiếng Việt không dấu và xuất PDF. Ngân hàng câu hỏi được tách hoàn toàn lên phía server và chấm điểm qua API bảo mật tích hợp sẵn trên Vercel (mã hóa token AES-256-GCM, xáo trộn đáp án động và kiểm soát truy cập).
+      </p>
+      <p>
+        <b>Công nghệ:</b>
+        <code>React 19</code> <code>React Router</code> <code>Vite</code> <code>HTML5/CSS3</code> <code>Node.js</code> <code>Vercel Serverless Functions</code> <code>Node.js Crypto (AES-256-GCM, HMAC-SHA256)</code> <code>LocalStorage</code> <code>Vercel</code>
+      </p>
+      <a href="https://qnhax-chinhtri.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo - Ôn Tập Lý Luận Chính Trị" height="26" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>💕 <a href="https://love-journal-drab.vercel.app/" target="_blank">LoveJournal (Nhật Ký Đôi Mình)</a></h3>
+      <p>
+        Ứng dụng nhật ký đa nền tảng (Web/PWA &amp; Mobile) giúp các cặp đôi đếm ngày yêu, lưu giữ món ăn, địa điểm hẹn hò trên bản đồ tương tác và những kỷ niệm hằng ngày. Hỗ trợ ghép đôi qua mã/link mời để hai người cùng đồng bộ dữ liệu và hình ảnh riêng tư theo thời gian thực qua Cloud.
+      </p>
+      <p>
+        <b>Công nghệ:</b>
+        <code>React Native</code> <code>Expo (Expo Router)</code> <code>React Native Web</code> <code>TypeScript</code> <code>Supabase (PostgreSQL, Auth, Realtime, Storage + RLS)</code> <code>Leaflet Maps</code> <code>PWA (Service Worker, Web App Manifest)</code> <code>AsyncStorage</code> <code>Vercel</code>
+      </p>
+      <a href="https://love-journal-drab.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo - LoveJournal" height="26" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>🎬 <a href="https://cineverse-omega-one.vercel.app/" target="_blank">CineVerse</a></h3>
+      <p>
+        CineVerse là ứng dụng web khám phá và tra cứu phim điện ảnh trực tuyến sử dụng dữ liệu từ TMDB API. Người dùng có thể xem thông tin chi tiết, trailer, tìm kiếm, lọc phim theo thể loại/năm/đánh giá, viết bình luận, cũng như quản lý danh sách phim yêu thích và lịch sử xem cá nhân với giao diện Dark/Light Mode responsive trên mọi thiết bị.
+      </p>
+      <p>
+        <b>Công nghệ:</b>
+        <code>React 19</code> <code>Vite</code> <code>Tailwind CSS v4</code> <code>React Router DOM</code> <code>Axios</code> <code>Swiper</code> <code>React Hot Toast</code> <code>TMDB API</code> <code>LocalStorage</code> <code>ESLint</code>
+      </p>
+      <a href="https://cineverse-omega-one.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo - CineVerse" height="26" />
+      </a>
+    </td>
+  </tr>
+</table>
+<br>
+
 <h2 align="center">🔥 GitHub Stats 🔥</h2>
 <!-- https://github.com/anuraghazra/github-readme-stats -->
 <br>
